@@ -86,6 +86,17 @@ This repository is a documentation and download mirror; source code and binaries
 If this project saves you time, star it, share it with someone who needs it, or support maintenance through [Buy Me a Coffee](https://buymeacoffee.com/dirty1234dj) or [olithm.com/me](https://www.olithm.com/me) (credit top-ups are usable through the OlithmRouter relay and count as sponsorship).
 <!-- community:end -->
 
+## Star history
+
+<p align="center">
+  <a href="https://star-history.com/#dirty1234dirty-dev/OLpanDownloader-dl&Date">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=dirty1234dirty-dev/OLpanDownloader-dl&type=Date&theme=dark">
+      <img src="https://api.star-history.com/svg?repos=dirty1234dirty-dev/OLpanDownloader-dl&type=Date" alt="Star history of OLpanDownloader-dl" width="600">
+    </picture>
+  </a>
+</p>
+
 <details>
 <summary>🔎 關鍵詞 / Keywords：網盤下載器鏡像 · 免帳號 · 不限速 · 直鏈解析（點開展開）</summary>
 
