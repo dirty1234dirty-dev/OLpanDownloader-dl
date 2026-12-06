@@ -1,4 +1,11 @@
-<p align="center"><a href="README.en.md">English</a> · <b>繁體中文</b> · <a href="README.zh-CN.md">简体中文</a></p>
+<p align="center">
+  <a href="https://github.com/dirty1234dirty-dev/OLpanDownloader-dl"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-OLpanDownloader--dl-0D1117?style=flat-square&logo=github&logoColor=white"></a>
+  <a href="https://olithm.com/"><img alt="Website" src="https://img.shields.io/badge/website-olithm.com-4F9DFF?style=flat-square&logo=googlechrome&logoColor=white"></a>
+  <a href="https://github.com/dirty1234dirty-dev/OLpanDownloader-release/releases/latest"><img alt="Main download" src="https://img.shields.io/badge/main%20download-OLpanDownloader--release-2EA043?style=flat-square&logo=github&logoColor=white"></a>
+  <img alt="Windows and Android" src="https://img.shields.io/badge/platform-Windows%20%2F%20Android-0078D4?style=flat-square&logo=windows&logoColor=white">
+</p>
+
+<p align="center"><b>English</b> · <a href="README.zh-TW.md">繁體中文</a> · <a href="README.zh-CN.md">简体中文</a></p>
 
 <!-- community-badges:start -->
 <p align="center">
@@ -9,63 +16,74 @@
 </p>
 <!-- community-badges:end -->
 
-# OLpanDownloader-dl
+# OLpan Downloader — Download Mirror
 
-[OL网盘助手](https://github.com/dirty1234dirty-dev/OLpanDownloader-release)（原 OLpanDownloader）**下載備援鏡像** — Windows / Android 安裝檔。
+A **backup mirror** for OLpan Downloader (formerly OLpanDownloader) Windows and Android installers. The main download repository is [OLpanDownloader-release](https://github.com/dirty1234dirty-dev/OLpanDownloader-release/releases/latest); use this mirror if the main release page is unavailable.
 
-## OlithmRouter · 統一 LLM API 中轉站
+## OlithmRouter · Unified LLM API Gateway
 
 <div align="center">
   <a href="https://olithm.com/?utm_source=github&utm_medium=repo&utm_campaign=OLpanDownloader-dl">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="assets/router-banner-dark.png">
-      <img src="assets/router-banner-light.png" alt="OlithmRouter — 統一 LLM API 中轉站：一個 Key 接入 GPT、Claude、Gemini" width="100%">
+      <img src="assets/router-banner-light.png" alt="OlithmRouter — unified LLM API gateway: one key for GPT, Claude, and Gemini" width="100%">
     </picture>
   </a>
 </div>
 
-這些產品與專案都由 OLITHM 發布。[**OlithmRouter**](https://olithm.com/?utm_source=github&utm_medium=repo&utm_campaign=OLpanDownloader-dl) 是 OLITHM 自營的 **統一 LLM API 中轉站**：**一個 API Key、一個 Base URL**，同一個域名原生支援 **OpenAI、Anthropic、Gemini** 三種協議，接入 GPT、Claude、Gemini、Grok、DeepSeek、GLM、Kimi 等模型。Codex、Claude Code、Gemini CLI、OpenCode 只改一行 Base URL 即可使用；穩定分組可用率 99%+，上游真出錯才自動切換，模型絕不降級，按量計費、逐條可查。
+Looking for what else OLITHM builds? [**OlithmRouter**](https://olithm.com/?utm_source=github&utm_medium=repo&utm_campaign=OLpanDownloader-dl) is our own **unified LLM API gateway**: **one API key, one Base URL**. A single domain speaks the **OpenAI, Anthropic, and Gemini** protocols natively and serves GPT, Claude, Gemini, Grok, DeepSeek, GLM, Kimi, and more. Codex, Claude Code, Gemini CLI, and OpenCode connect by changing one line of Base URL. Stable groups hold a 99%+ availability rate, failover happens only when an upstream really errors, models are never silently downgraded, and usage is metered and itemised.
 
 <p>
-  <a href="https://olithm.com/?utm_source=github&utm_medium=repo&utm_campaign=OLpanDownloader-dl"><img alt="官網" src="https://img.shields.io/badge/%E5%AE%98%E7%B6%B2-olithm.com-4F9DFF?style=flat-square&logo=googlechrome&logoColor=white"></a>
-  <a href="https://olithm.com/models?utm_source=github&utm_medium=repo&utm_campaign=OLpanDownloader-dl"><img alt="模型廣場" src="https://img.shields.io/badge/%E6%A8%A1%E5%9E%8B%E5%BB%A3%E5%A0%B4-%E5%8D%B3%E6%99%82%E5%83%B9%E6%A0%BC-2EA043?style=flat-square"></a>
-  <a href="https://olithm.com/docs?utm_source=github&utm_medium=repo&utm_campaign=OLpanDownloader-dl"><img alt="API 文檔" src="https://img.shields.io/badge/API%20%E6%96%87%E6%AA%94-%E5%BF%AB%E9%80%9F%E9%96%8B%E5%A7%8B-0A84FF?style=flat-square"></a>
-  <a href="https://github.com/dirty1234dirty-dev/OLAPIConnect"><img alt="Windows 客戶端" src="https://img.shields.io/badge/Windows%20%E5%AE%A2%E6%88%B6%E7%AB%AF-%E4%B8%80%E9%8D%B5%E9%85%8D%E7%BD%AE-0078D4?style=flat-square&logo=windows&logoColor=white"></a>
+  <a href="https://olithm.com/?utm_source=github&utm_medium=repo&utm_campaign=OLpanDownloader-dl"><img alt="Website" src="https://img.shields.io/badge/website-olithm.com-4F9DFF?style=flat-square&logo=googlechrome&logoColor=white"></a>
+  <a href="https://olithm.com/models?utm_source=github&utm_medium=repo&utm_campaign=OLpanDownloader-dl"><img alt="Model catalog" src="https://img.shields.io/badge/models-live%20pricing-2EA043?style=flat-square"></a>
+  <a href="https://olithm.com/docs?utm_source=github&utm_medium=repo&utm_campaign=OLpanDownloader-dl"><img alt="API docs" src="https://img.shields.io/badge/API%20docs-quick%20start-0A84FF?style=flat-square"></a>
+  <a href="https://github.com/dirty1234dirty-dev/OLAPIConnect"><img alt="One-click Windows client" src="https://img.shields.io/badge/Windows%20client-one--click%20setup-0078D4?style=flat-square&logo=windows&logoColor=white"></a>
 </p>
 
 ---
 
-## 下載
+## Download
 
-主下載庫：[OLpanDownloader-release](https://github.com/dirty1234dirty-dev/OLpanDownloader-release/releases/latest)
+**Main repository:** [OLpanDownloader-release releases](https://github.com/dirty1234dirty-dev/OLpanDownloader-release/releases/latest)
 
-## 官網
+## What OLpan Downloader does
 
-- 產品與帳號入口：[olithm.com](https://olithm.com/?utm_source=github&utm_medium=repo&utm_campaign=OLpanDownloader-dl)
-- 客服（72 小時內回覆）：[www.olithm.com/support](https://www.olithm.com/support)
+OLpan Downloader is a no-login, no-speed-limit cloud-drive downloader and direct-link parser for Baidu, Quark, UC, Xunlei, 139, Tianyi, China Unicom, 123, Aliyun, and Chengtong links. It is available for Windows and Android.
+
+## Official links
+
+- Product and account portal: [olithm.com](https://olithm.com/)
+- Support: [www.olithm.com/support](https://www.olithm.com/support)
+- Main download repository: [OLpanDownloader-release](https://github.com/dirty1234dirty-dev/OLpanDownloader-release)
+
+## Notes
+
+- This repository is a mirror; release assets are maintained in the main repository.
+- Card keys, plan details, and usage instructions are handled on the official platform.
+- Support replies within 72 hours.
 
 ---
 
 <!-- community:start -->
-## 貢獻者與社群
+## Contributors and community
 
 <p align="center">
   <a href="https://github.com/dirty1234dirty-dev/OLpanDownloader-dl/graphs/contributors">
-    <img src="https://contrib.rocks/image?repo=dirty1234dirty-dev/OLpanDownloader-dl&max=100&columns=14" alt="OL网盘助手 下載備援鏡像 貢獻者" />
+    <img src="https://contrib.rocks/image?repo=dirty1234dirty-dev/OLpanDownloader-dl&max=100&columns=14" alt="OLpan Downloader mirror contributors" />
   </a>
 </p>
 
-[完整貢獻名單](https://github.com/dirty1234dirty-dev/OLpanDownloader-dl/graphs/contributors) · [系列貢獻牆](https://github.com/dirty1234dirty-dev/dirty1234dirty-dev/blob/main/CONTRIBUTORS.md)
+[Full contributor list](https://github.com/dirty1234dirty-dev/OLpanDownloader-dl/graphs/contributors) · [Series contributors wall](https://github.com/dirty1234dirty-dev/dirty1234dirty-dev/blob/main/CONTRIBUTORS.md)
 
-這個倉庫是產品文件與下載鏡像，原始碼與二進位檔案依產品授權提供。
+This repository is a documentation and download mirror; source code and binaries are governed by the product license.
 
-- [參與貢獻](CONTRIBUTING.md)：問題回報、文件修正、範例補充、PR
-- [行為準則](CODE_OF_CONDUCT.md)：讓討論保持專業與友善
-- [安全性政策](SECURITY.md)：漏洞請私下回報，不要開公開 Issue
-- [支援與贊助](SUPPORT.md)：取得協助、企業合作、贊助這個專案
-- [Discussions](https://github.com/dirty1234dirty-dev/OLpanDownloader-dl/discussions)：提問、分享用法、投票選下一批功能
+- [Contributing](CONTRIBUTING.md): bug reports, documentation fixes, examples, and pull requests
+- [Code of Conduct](CODE_OF_CONDUCT.md): keep discussions professional and welcoming
+- [Security policy](SECURITY.md): report vulnerabilities privately, never in a public issue
+- [Support and sponsorship](SUPPORT.md): get help, discuss partnerships, sponsor the project
+- [Discussions](https://github.com/dirty1234dirty-dev/OLpanDownloader-dl/discussions): ask questions, share usage, vote on the roadmap
 
-如果這個專案幫你省下時間，歡迎按 Star、分享給需要的人，或透過 [Buy Me a Coffee](https://buymeacoffee.com/dirty1234dj) 或 [olithm.com/me](https://www.olithm.com/me)（充值額度可同時用於 OlithmRouter 中轉，也視為贊助） 支持後續維護。
+If this project saves you time, star it, share it with someone who needs it, or support maintenance through [Buy Me a Coffee](https://buymeacoffee.com/dirty1234dj) or [olithm.com/me](https://www.olithm.com/me) (credit top-ups are usable through the OlithmRouter relay and count as sponsorship).
 <!-- community:end -->
 
 <details>
