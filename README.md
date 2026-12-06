@@ -1,3 +1,5 @@
+<p align="center"><a href="README.en.md">English</a> · <b>繁體中文</b></p>
+
 # OLpanDownloader-dl
 
 [OL网盘助手](https://github.com/dirty1234dirty-dev/OLpanDownloader)（原 OLpanDownloader）**下載備援鏡像** — Windows / Android 安裝檔。
