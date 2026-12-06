@@ -1,5 +1,14 @@
 <p align="center"><a href="README.en.md">English</a> · <b>繁體中文</b></p>
 
+<!-- community-badges:start -->
+<p align="center">
+  <a href="https://github.com/dirty1234dirty-dev/OLpanDownloader-dl/graphs/contributors"><img alt="Contributors" src="https://img.shields.io/github/contributors/dirty1234dirty-dev/OLpanDownloader-dl?style=flat-square"></a>
+  <a href="CONTRIBUTING.md"><img alt="PRs welcome" src="https://img.shields.io/badge/PRs-welcome-8B5CF6?style=flat-square"></a>
+  <a href="https://github.com/dirty1234dirty-dev/OLpanDownloader-dl/discussions"><img alt="Discussions" src="https://img.shields.io/badge/discussions-open-4F9DFF?style=flat-square&logo=github"></a>
+  <a href="https://olithm.com/?utm_source=github&utm_medium=funding&utm_campaign=OLpanDownloader-dl"><img alt="Sponsor OLITHM" src="https://img.shields.io/badge/sponsor-OLITHM-8B5CF6?style=flat-square"></a>
+</p>
+<!-- community-badges:end -->
+
 # OLpanDownloader-dl
 
 [OL网盘助手](https://github.com/dirty1234dirty-dev/OLpanDownloader-release)（原 OLpanDownloader）**下載備援鏡像** — Windows / Android 安裝檔。
@@ -36,6 +45,28 @@
 - 客服（72 小時內回覆）：[www.olithm.com/support](https://www.olithm.com/support)
 
 ---
+
+<!-- community:start -->
+## 貢獻者與社群
+
+<p align="center">
+  <a href="https://github.com/dirty1234dirty-dev/OLpanDownloader-dl/graphs/contributors">
+    <img src="https://contrib.rocks/image?repo=dirty1234dirty-dev/OLpanDownloader-dl&max=100&columns=14" alt="OL网盘助手 下載備援鏡像 貢獻者" />
+  </a>
+</p>
+
+[完整貢獻名單](https://github.com/dirty1234dirty-dev/OLpanDownloader-dl/graphs/contributors) · [系列貢獻牆](https://github.com/dirty1234dirty-dev/dirty1234dirty-dev/blob/main/CONTRIBUTORS.md)
+
+這個倉庫是產品文件與下載鏡像，原始碼與二進位檔案依產品授權提供。
+
+- [參與貢獻](CONTRIBUTING.md)：問題回報、文件修正、範例補充、PR
+- [行為準則](CODE_OF_CONDUCT.md)：讓討論保持專業與友善
+- [安全性政策](SECURITY.md)：漏洞請私下回報，不要開公開 Issue
+- [支援與贊助](SUPPORT.md)：取得協助、企業合作、贊助這個專案
+- [Discussions](https://github.com/dirty1234dirty-dev/OLpanDownloader-dl/discussions)：提問、分享用法、投票選下一批功能
+
+如果這個專案幫你省下時間，歡迎按 Star、分享給需要的人，或透過 [olithm.com](https://olithm.com/?utm_source=github&utm_medium=repo&utm_campaign=OLpanDownloader-dl) 支持後續維護。
+<!-- community:end -->
 
 <details>
 <summary>🔎 關鍵詞 / Keywords：網盤下載器鏡像 · 免帳號 · 不限速 · 直鏈解析（點開展開）</summary>
